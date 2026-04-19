@@ -1,0 +1,16 @@
+LTspice 26.0.1 for Windows
+Circuit: K:\hackathon\IITB\Draft1.net
+Start Time: Mon Mar 16 14:18:32 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n002 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.036 seconds.
+
+Files loaded:
+K:\hackathon\IITB\Draft1.net
+

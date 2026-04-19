@@ -1,0 +1,22 @@
+Sallen-Key Low-Pass Filter AC Analysis
+* --- 1. Power & Virtual Ground ---
+Vcc VCC 0 DC 3.3
+R_div1 VCC v_ref 10k
+R_div2 v_ref 0 10k
+C_ref v_ref 0 10u
+
+* --- 2. Input Signal (AC Source) ---
+Vin in v_ref DC 0 AC 1
+
+* --- 3. Sallen-Key Components (fc = 482 Hz) ---
+R1 in node_A 15k
+R2 node_A in_plus 15k
+C1 node_A out 22n
+C2 in_plus v_ref 22n
+
+* --- 4. The Op-Amp (Ideal Buffer Model) ---
+E1 out 0 in_plus out 1Meg
+
+* --- 5. Simulation Directive ---
+.ac dec 20 1 10k
+.end

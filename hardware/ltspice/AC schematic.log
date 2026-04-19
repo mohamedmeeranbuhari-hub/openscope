@@ -1,0 +1,15 @@
+LTspice 26.0.1 for Windows
+Circuit: K:\hackathon\IITB\AC schematic.net
+Start Time: Mon Mar 16 18:37:43 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.040 seconds.
+
+Files loaded:
+K:\hackathon\IITB\AC schematic.net
+C:\Users\meeran\AppData\Local\LTspice\lib\sub\UniversalOpAmp1.lib
+
